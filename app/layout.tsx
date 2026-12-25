@@ -33,11 +33,6 @@ export default async function RootLayout({
         <Providers initialSession={initialSession}>
           <main className="space-y-3 p-2 sm:p-4">
             <NavBar />
-            <div className="rounded-3xl bg-red-600 text-white py-3 px-5 text-center overflow-hidden ">
-              <div className="animate-marquee inline-block whitespace-nowrap">
-                <p>{rootStaticPagesTranslate[lang].layout.fixed.message}</p>
-              </div>
-            </div>
             {interceptor}
             {children}
             <Footer />
