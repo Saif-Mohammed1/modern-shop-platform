@@ -104,9 +104,9 @@ const Footer = () => {
   ];
 
   const contactInfo = [
-    { icon: <FaMapMarkerAlt />, text: "123 Street, Cairo, Egypt" },
-    { icon: <FaPhone />, text: "+1234567890" },
-    { icon: <FaEnvelope />, text: "info@example.com" },
+    { icon: <FaMapMarkerAlt />, text: "Cairo, Egypt" },
+    { icon: <FaPhone />, text: "+20 100 000 0000" },
+    { icon: <FaEnvelope />, text: "hello@modernshop.example" },
   ];
 
   const navigationLinks = [
