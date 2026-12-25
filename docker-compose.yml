@@ -1,12 +1,15 @@
-# docker-compose file for the Next.js application with MongoDB
+# docker-compose file for the Next.js application with PostgreSQL
 services:
   next_app:
+    build: .
     depends_on:
       postgres:
         condition: service_healthy # Wait for db to be healthy
     env_file:
       - ./config/.env
-    postgres:
+    ports:
+      - '3000:3000'
+  postgres:
     image: postgres:15
     restart: always
     ports:
@@ -22,4 +25,3 @@ services:
       retries: 5
 volumes:
   postgres_data:
-   
